@@ -32,7 +32,12 @@ h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--acc
 .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
 .kpi b{display:block;font-size:30px;font-weight:800;letter-spacing:-.02em}
 .kpi span{font-size:13px;color:var(--muted)}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px;align-items:center}
+.cta .btn{white-space:nowrap}
+.cta .btn.ig{border-color:rgba(225,48,108,.45)}
+.cta .btn.ig:before{content:"";width:14px;height:14px;border-radius:4px;border:2px solid currentColor;box-sizing:border-box;opacity:.8}
+.cta-note{margin-top:12px;font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:flex-start;max-width:760px}
+.cta-note b{color:var(--text);font-weight:600}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;font-weight:700;font-size:15px;border:1px solid var(--line);color:var(--text);background:var(--panel2)}
 .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#0b1020;border:0}
 .btn:hover{text-decoration:none;filter:brightness(1.1)}
@@ -94,7 +99,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;back
 .wshot a.zoom{display:block;cursor:zoom-in}
 .wshot img{width:100%;border-radius:12px;border:1px solid var(--line);display:block;margin-bottom:14px}
 footer{padding:48px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-@media(max-width:640px){header.hero{padding:64px 0 40px}.phone{width:100%;max-width:300px;margin:0 auto}nav ul{display:none}section{padding:56px 0}}
+@media(max-width:640px){.cta{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;margin-left:-24px;margin-right:-24px;padding:2px 24px 10px;scrollbar-width:none}.cta::-webkit-scrollbar{display:none}.cta .btn{flex:0 0 auto;scroll-snap-align:start;padding:10px 14px;font-size:14px}.cta-note{font-size:12.5px}header.hero{padding:64px 0 40px}.phone{width:100%;max-width:300px;margin:0 auto}nav ul{display:none}section{padding:56px 0}}
 </style>
 </head>
 <body>
@@ -133,10 +138,11 @@ footer{padding:48px 0;color:var(--muted);font-size:14px;border-top:1px solid var
     <div class="cta">
       <a class="btn primary" href="#mvp">MVP 바로 보기</a>
       <a class="btn" href="https://github.com/jaegyunkim" target="_blank" rel="noopener">GitHub @jaegyunkim</a>
-      <a class="btn" href="https://www.instagram.com/todaysfishing_official" target="_blank" rel="noopener">Instagram 오늘의낚시</a>
-      <a class="btn" href="https://www.instagram.com/todaystoday_official/" target="_blank" rel="noopener">Instagram 오늘의하루</a>
-      <a class="btn" href="https://www.instagram.com/todaysbook_official/" target="_blank" rel="noopener">Instagram 오늘의책</a>
+      <a class="btn ig" href="https://www.instagram.com/todaysfishing_official" target="_blank" rel="noopener">Instagram 오늘의낚시</a>
+      <a class="btn ig" href="https://www.instagram.com/todaystoday_official/" target="_blank" rel="noopener">Instagram 오늘의하루</a>
+      <a class="btn ig" href="https://www.instagram.com/todaysbook_official/" target="_blank" rel="noopener">Instagram 오늘의책</a>
     </div>
+    <p class="cta-note"><span>📱</span><span>인스타그램은 일부 PC 웹 브라우저나 링크 미리보기 창에서 연결이 거부될 수 있습니다. <b>휴대폰에서 열면</b> 인스타그램 앱이나 모바일 웹으로 바로 이어지니, 모바일로 확인해 주시면 가장 매끄럽게 보실 수 있습니다.</span></p>
   </div>
 </header>
 
