@@ -121,6 +121,16 @@ footer{padding:48px 0;color:var(--muted);font-size:14px;border-top:1px solid var
 @media(max-width:640px){.cta{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;margin-left:-24px;margin-right:-24px;padding:2px 24px 10px;scrollbar-width:none}.cta::-webkit-scrollbar{display:none}.cta .btn{flex:0 0 auto;scroll-snap-align:start;padding:10px 14px;font-size:14px}.cta-note{font-size:12.5px}header.hero{padding:64px 0 40px}.phone{width:100%;max-width:300px;margin:0 auto}nav ul{display:none}section{padding:56px 0}}
 </style>
 <style>.mvp-list{grid-template-columns:1fr;grid-auto-rows:1fr}.mvp-list .card{display:flex}.mvp-list .shot{display:grid;grid-template-columns:300px minmax(0,1fr);gap:36px;align-items:center;width:100%}.mvp-list .phone{width:300px;max-width:300px;height:520px;margin:0}.mvp-list .phone img{width:100%;height:100%;object-fit:cover;object-position:top}.mvp-list .shot .body{min-width:0}@media(max-width:760px){.mvp-list{grid-auto-rows:auto}.mvp-list .shot{grid-template-columns:1fr;gap:20px}.mvp-list .phone{margin:0 auto;height:auto;max-width:300px}.mvp-list .phone img{height:auto}}</style>
+<style>
+.project-videos{padding:48px 0;background:var(--bg)}
+.project-video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:900px;margin:0 auto}
+.project-video-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.project-video-card video{display:block;width:100%;height:560px;max-height:70vh;object-fit:contain;background:#000}
+.project-video-copy{padding:22px 24px 26px}
+.project-video-copy h3{margin:12px 0 8px;font-size:21px}
+.project-video-copy p{color:var(--muted);font-size:15px;line-height:1.75}
+@media(max-width:640px){.project-video-grid{grid-template-columns:1fr;max-width:420px}.project-videos{padding:36px 0}.project-video-card video{height:auto;aspect-ratio:9/16;max-height:75vh}.project-video-copy{padding:20px}}
+</style>
 </head>
 <body>
 
@@ -146,6 +156,40 @@ footer{padding:48px 0;color:var(--muted);font-size:14px;border-top:1px solid var
 <section class="intro-video" aria-label="소개 영상" style="width:100%;background:#000;display:flex;justify-content:center;">
   <video src="assets/ai-agent-pipeline.mp4" autoplay muted loop playsinline controls preload="auto"
          style="width:100%;max-width:1200px;max-height:80vh;display:block;"></video>
+</section>
+
+
+<section id="project-videos" aria-labelledby="project-videos-title" class="project-videos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">PROJECT FILMS · 60 SECONDS</div>
+      <h2 id="project-videos-title">직접 만든 AI 프로젝트, 1분으로 만나보세요</h2>
+    </div>
+    <div class="project-video-grid">
+      <article class="project-video-card">
+        <video controls playsinline preload="metadata" poster="assets/agent-space-intro-poster.jpg" aria-label="AI 에이전트 스페이스 소개, 60초">
+          <source src="assets/agent-space-intro-60s.mp4" type="video/mp4">
+          브라우저에서 영상을 재생할 수 없습니다.
+        </video>
+        <div class="project-video-copy">
+          <span class="tag t">AI 에이전트</span><span class="tag">60초</span>
+          <h3>AI 에이전트 스페이스</h3>
+          <p>여러 AI 에이전트를 한 공간에 모아 함께 일하는 개인 작업 환경입니다. 옵시디언·노션으로 기억을 연결하고, 일과 일상을 함께하는 에이전트를 소개합니다.</p>
+        </div>
+      </article>
+      <article class="project-video-card">
+        <video controls playsinline preload="metadata" poster="assets/scrap-island-poster.jpg" aria-label="고철섬 게임 제작 소개, 60초">
+          <source src="assets/scrap-island-reel-60s.mp4" type="video/mp4">
+          브라우저에서 영상을 재생할 수 없습니다.
+        </video>
+        <div class="project-video-copy">
+          <span class="tag t">AI 게임 개발</span><span class="tag">60초</span>
+          <h3>고철섬 · AI로 만든 생존 게임</h3>
+          <p>Perplexity로 기획하고 Claude Code로 개발·개선한 생존 게임입니다. 피드백을 반영한 제작 과정과 블루투스 컨트롤러 플레이를 담았습니다.</p>
+        </div>
+      </article>
+    </div>
+  </div>
 </section>
 
 <header class="hero" id="top">
